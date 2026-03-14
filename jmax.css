@@ -3,10 +3,8 @@
     --font-body: "Montserrat", Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --bg: #fff7fb;
     --surface: #ffffff;
-    /* --accent: #7b2d6d; */
     --accent: #de1c46;
     /* deep plum */
-    /* --accent-2: #f27ea8; */
     --accent-2: #f27eba;
     /* blush */
     --muted: #6b6b76;
@@ -19,7 +17,7 @@
 }
 
 * {
-    box-sizing: border-box;
+    box-sizing: border-box
 }
 
 html {
@@ -29,7 +27,7 @@ html {
 
 body {
     margin: 0;
-    background: linear-gradient(180deg, var(--bg) 0%, #fff0f8 100%);
+    background: linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
     color: #0f172a;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -48,20 +46,19 @@ h4 {
     font-family: var(--font-heading);
     font-weight: 700;
     letter-spacing: -0.01em;
+    /* margin: .4em 0 .6em; */
 }
 
 h1 {
-    font-size: clamp(28px, 4vw, 44px);
-    font-size: clamp(30px, 4.6vw, 48px)
+    font-size: clamp(28px, 4vw, 44px)
 }
 
 h2 {
-    font-size: clamp(20px, 3vw, 28px);
-    font-size: clamp(24px, 3.3vw, 36px)
+    font-size: clamp(20px, 3vw, 28px)
 }
 
 h3 {
-    /* font-size: 18px; */
+    font-size: 18px
 }
 
 /* Header/Nav */
@@ -71,8 +68,8 @@ header {
     z-index: 60;
     height: var(--nav-height);
     backdrop-filter: blur(6px);
-    background: rgba(255, 255, 255, 0.9);
-    border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+    background: rgba(255, 255, 255, 0.8);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -91,28 +88,22 @@ header {
     display: flex;
     align-items: center;
     gap: 12px;
-    font-weight: 700;
-    color: var(--accent);
+    font-weight: 700
 }
 
 .logo {
-    width: 48px;
-    height: 48px;
-    border-radius: 12px;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
     display: grid;
     place-items: center;
-    /* background: linear-gradient(135deg, rgba(123, 45, 109, 0.12), rgba(246, 198, 216, 0.06)); */
-    color: var(--accent);
-    font-weight: 800;
-    font-size: 16px;
+    /* background: linear-gradient(135deg, var(--accent), #ffd6b8); */
+    color: #fff;
+    font-weight: 800
 }
 
 .logo img {
     border-radius: 10px;
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
 }
 
 nav {
@@ -135,13 +126,13 @@ nav {
 
 .nav-links a:hover {
     color: #0f172a;
-    background: rgba(123, 45, 109, 0.06)
+    background: rgba(0, 0, 0, 0.04)
 }
 
 .cta {
     display: inline-block;
     padding: 10px 14px;
-    /* border-radius: 10px; */
+    border-radius: 10px;
     background: linear-gradient(90deg, var(--accent), var(--accent-2));
     color: #fff;
     font-weight: 700;
@@ -152,9 +143,9 @@ nav {
 
 .menu-toggle {
     display: none;
-    background: #fff5f9;
+    background: #f1f5f9;
     border: 1px solid rgba(0, 0, 0, 0.06);
-    color: var(--accent);
+    color: #0f172a;
     padding: 8px 12px;
     border-radius: 10px;
     font-weight: 700;
@@ -167,8 +158,9 @@ nav {
     left: 0;
     width: 100%;
     background: #ffffff;
+    /* border-radius: 0 0 14px 14px; */
     border-radius: 0px;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
     padding: 14px;
     display: none;
     flex-direction: column;
@@ -189,7 +181,7 @@ nav {
 }
 
 .mobile-menu a:hover {
-    background: #fff6fb
+    background: #f1f5f9
 }
 
 .mobile-menu.open {
@@ -226,6 +218,7 @@ main {
 
 /* HERO */
 .hero {
+    /* min-height: 60vh; */
     display: grid;
     grid-template-columns: 1fr 420px;
     gap: 28px;
@@ -236,7 +229,7 @@ main {
     background: var(--card);
     padding: 36px;
     border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(123, 45, 109, 0.06);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
 }
 
 .eyebrow {
@@ -247,10 +240,10 @@ main {
     font-size: 13px
 }
 
-/* h1 {
+h1 {
     font-size: clamp(28px, 4vw, 44px);
     margin: 8px 0 12px
-} */
+}
 
 p.lead {
     color: var(--muted);
@@ -272,7 +265,7 @@ p.lead {
     border-radius: 12px;
     padding: 16px;
     background: #ffffff;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
     display: flex;
     gap: 10px;
     align-items: center
@@ -282,15 +275,16 @@ p.lead {
     width: 88px;
     height: 64px;
     border-radius: 8px;
-    background: linear-gradient(135deg, #ffeef8, #ffe0f4);
+    background: linear-gradient(135deg, #e2e8f0, #cbd5e1);
     display: grid;
     place-items: center;
-    color: var(--accent);
+    color: #475569;
     font-weight: 700
 }
 
 /* SERVICES */
 .service-list {
+    /* margin-top: 44px; */
     display: flex;
     flex-direction: column;
     gap: 18px
@@ -300,17 +294,17 @@ p.lead {
     display: flex;
     flex-direction: column;
     gap: 18px;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), #fffafc);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), #fbfdff);
     border-radius: 14px;
-    border: 1px solid rgba(15, 23, 42, 0.02);
-    box-shadow: 0 10px 30px rgba(14, 20, 30, 0.04);
+    border: 1px solid rgba(15, 23, 42, 0.04);
+    box-shadow: 0 10px 30px rgba(14, 20, 30, 0.06);
     overflow: hidden;
     transition: transform .22s cubic-bezier(.2, .9, .2, 1), box-shadow .22s;
 }
 
 .service-item:hover {
     transform: translateY(-6px);
-    box-shadow: 0 18px 36px rgba(14, 20, 30, 0.06)
+    box-shadow: 0 22px 44px rgba(14, 20, 30, 0.10)
 }
 
 .svc-image {
@@ -318,7 +312,7 @@ p.lead {
     height: 220px;
     flex: 0 0 auto;
     display: block;
-    background: #fff0f6;
+    background: #e6eef6;
     overflow: hidden
 }
 
@@ -352,7 +346,7 @@ p.lead {
 .badge {
     display: inline-block;
     align-self: flex-start;
-    background: rgba(123, 45, 109, 0.08);
+    background: rgba(53, 120, 255, 0.08);
     color: var(--accent);
     padding: 6px 8px;
     border-radius: 8px;
@@ -380,10 +374,10 @@ p.lead {
     background: linear-gradient(90deg, var(--accent), var(--accent-2));
     color: white;
     padding: 8px 12px;
-    /* border-radius: 10px; */
+    border-radius: 10px;
     text-decoration: none;
     font-weight: 700;
-    box-shadow: 0 6px 18px rgba(123, 45, 109, 0.08)
+    box-shadow: 0 6px 18px rgba(255, 107, 53, 0.12)
 }
 
 .svc-meta {
@@ -407,7 +401,7 @@ p.lead {
     margin: 0;
     font-size: 22px;
     font-family: var(--font-heading);
-    color: var(--accent);
+    /* color: var(--accent); */
 }
 
 .tags {
@@ -481,6 +475,198 @@ p.lead {
     margin-left: 4px;
 }
 
+/* Products grid (now placed above portfolio) */
+.products {
+    margin-top: 18px;
+    /* padding: 18px; */
+    border-radius: 12px;
+    /* background: linear-gradient(180deg, #fff, #fff9fb); */
+    /* border: 1px solid rgba(123, 45, 109, 0.04); */
+    /* box-shadow: 0 8px 24px rgba(18, 24, 33, 0.03) */
+}
+
+.products h3 {
+    margin: 0 0 12px 0;
+    font-size: 22px;
+    font-family: var(--font-heading);
+    /* color: var(--accent); */
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin-top: 12px
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(123, 45, 109, 0.04)
+}
+
+.product-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px
+}
+
+.product-title {
+    font-weight: 700;
+    color: #0f172a;
+    font-size: 15px
+}
+
+.product-price {
+    color: var(--accent);
+    /* font-weight: 800; */
+    font-weight: 600;
+    font-size: 14px;
+    /* margin-top: 4px */
+}
+
+.product-actions {
+    margin-top: auto;
+    display: flex;
+    gap: 8px;
+    align-items: center
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid rgba(123, 45, 109, 0.08);
+    color: var(--accent);
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-family: var(--font-body);
+    text-decoration: none;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Product modal overlay and content */
+.product-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 200;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+
+.product-modal.open {
+    display: flex
+}
+
+/* centered content container with padding and max-height so it doesn't touch top/bottom */
+.product-modal-content {
+    width: 100%;
+    max-width: 900px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 18px;
+    position: relative;
+    box-shadow: 0 30px 60px rgba(2, 6, 23, 0.45);
+    max-height: calc(100vh - 80px);
+    /* prevents touching top/bottom */
+    overflow: auto;
+    /* scroll when content is long */
+}
+
+.product-modal-content h3.modal-title {
+    margin: 0 0 12px 0;
+    font-size: 20px;
+    /* color: var(--accent); */
+}
+
+.pm-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #fff;
+    border-radius: 8px;
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    cursor: pointer;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.06)
+}
+
+/* modal inner card: image + body */
+.product-modal-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 8px;
+}
+
+.product-modal-card .pm-img {
+    background-size: cover;
+    background-position: center;
+    min-height: 320px;
+    max-height: 400px;
+    border-radius: 8px
+}
+
+.product-modal-card .pm-body {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pm-price {
+    font-size: 18px;
+    font-weight: 800;
+    /* color: #0f172a; */
+    color: var(--accent);
+}
+
+.pm-specs {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.pm-details {
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* HIDE EXTRA PORTFOLIO CARDS ON GRID (they remain in DOM for lightbox navigation) */
+.project.extra {
+    display: none;
+}
+
+/* simple controls area below the portfolio grid */
+#portfolioControls {
+    margin-top: 12px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+#showAllProjects {
+    cursor: pointer;
+}
+
+@media(max-width:900px) {
+    .product-modal-card {
+        grid-template-columns: 1fr;
+    }
+}
+
+
 @media (min-width:900px) {
     .service-list {
         gap: 48px
@@ -550,7 +736,7 @@ p.lead {
     align-items: flex-end;
     justify-content: flex-start;
     padding: 0;
-    background: #fff3f9
+    background: #e9eef6
 }
 
 .project .proj-img {
@@ -558,6 +744,7 @@ p.lead {
     height: 100%;
     object-fit: cover;
     display: block;
+    /* vertical-align: middle; */
     aspect-ratio: 16/9;
     transition: transform .28s ease
 }
@@ -577,16 +764,17 @@ p.lead {
     border-radius: 8px;
     font-weight: 700;
     font-size: 13px;
-    box-shadow: 0 6px 18px rgba(2, 6, 23, 0.06);
+    box-shadow: 0 6px 18px rgba(2, 6, 23, 0.08);
     color: #0f172a;
 }
 
+/* subtle dark gradient to improve contrast for label */
 .project::after {
     content: "";
     position: absolute;
     inset: 0;
     z-index: 1;
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0.0) 40%, rgba(0, 0, 0, 0.12) 100%);
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.0) 40%, rgba(0, 0, 0, 0.18) 100%);
     pointer-events: none;
 }
 
@@ -607,6 +795,7 @@ p.lead {
 }
 
 .lightbox-content {
+    /* max-width: 1200px; */
     max-width: 700px;
     width: 100%;
     background: #ffffff;
@@ -694,11 +883,12 @@ p.lead {
 
 /* Testimonials */
 .testimonials {
+    /* margin-top: 44px; */
     padding: 18px;
     padding-bottom: 60px;
     border-radius: 12px;
     background: #ffffff;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
     position: relative;
 }
 
@@ -713,7 +903,7 @@ p.lead {
     min-width: 260px;
     padding: 16px;
     border-radius: 10px;
-    background: #fff8fb
+    background: #f8fafc
 }
 
 .stars {
@@ -757,6 +947,7 @@ p.lead {
 
 /* Locations */
 .locations {
+    /* margin-top: 28px; */
     display: grid;
     grid-template-columns: 1fr;
     gap: 18px
@@ -772,8 +963,8 @@ p.lead {
     border-radius: 12px;
     overflow: hidden;
     background: #ffffff;
-    border: 1px solid rgba(15, 23, 42, 0.02);
-    box-shadow: 0 10px 30px rgba(14, 20, 30, 0.04);
+    border: 1px solid rgba(15, 23, 42, 0.04);
+    box-shadow: 0 10px 30px rgba(14, 20, 30, 0.06);
     display: flex;
     flex-direction: column
 }
@@ -842,24 +1033,32 @@ p.lead {
     margin-top: 24px
 }
 
+/* ===== contact overflow fixes =====
+   Prevent children from forcing the container wider than it should be.
+   Add this after your existing contact styles.
+*/
 .contact,
 .contact * {
     box-sizing: border-box;
 }
 
+/* allow direct children of the .contact grid to shrink properly */
 .contact>* {
     min-width: 0;
 }
 
+/* same for the contact cards grid items and service-like cards inside */
 .contact-cards,
 .contact-cards>* {
     min-width: 0;
 }
 
+/* allow the contact-method flex items to shrink (fixes long links / unbreakable content) */
 .contact-method {
     min-width: 0;
 }
 
+/* ensure images / icons never overflow their containers */
 .contact-method .icon-img,
 .contact .proj-img,
 .svc-image img {
@@ -868,6 +1067,7 @@ p.lead {
     display: block;
 }
 
+/* inputs/forms scale to fit the column and avoid overflow */
 .contact-card input,
 .contact-card textarea,
 .contact input,
@@ -879,6 +1079,7 @@ p.lead {
     box-sizing: border-box;
 }
 
+/* make long links wrap instead of forcing width */
 .contact-method .contact-link,
 .contact .map-body,
 .contact .svc-meta {
@@ -886,6 +1087,9 @@ p.lead {
     word-break: break-word;
     white-space: normal;
 }
+
+/* if you prefer to visually clip any tiny overflow (optional) */
+/* .contact { overflow: hidden; } */
 
 .contact-cards {
     display: grid;
@@ -895,15 +1099,15 @@ p.lead {
 }
 
 .contact-method {
-    background: linear-gradient(180deg, #ffffff, #fff7fb);
+    background: linear-gradient(180deg, #ffffff, #fbfdff);
     padding: 16px;
     border-radius: 14px;
-    box-shadow: 0 8px 24px rgba(18, 24, 33, 0.04);
+    box-shadow: 0 8px 24px rgba(18, 24, 33, 0.06);
     display: flex;
     gap: 14px;
     align-items: center;
     transition: transform .22s cubic-bezier(.2, .9, .2, 1), box-shadow .22s;
-    border: 1px solid rgba(215, 170, 205, 0.06);
+    border: 1px solid rgba(15, 23, 42, 0.03);
     border: 1px solid var(--accent);
     text-decoration: none;
     color: inherit
@@ -911,7 +1115,7 @@ p.lead {
 
 .contact-method:hover {
     transform: translateY(-6px);
-    box-shadow: 0 18px 36px rgba(15, 23, 42, 0.06)
+    box-shadow: 0 18px 36px rgba(15, 23, 42, 0.08)
 }
 
 .contact-method .icon-img {
@@ -920,6 +1124,8 @@ p.lead {
     border-radius: 10px;
     object-fit: cover;
     flex: 0 0 56px;
+    /* background: linear-gradient(135deg, #fff, #f7f9fb); */
+    /* box-shadow: 0 6px 12px rgba(0, 0, 0, 0.04) */
 }
 
 .contact-body {
@@ -932,8 +1138,8 @@ p.lead {
     margin: 0;
     font-size: 15px;
     color: #0f172a;
+    font-weight: 700;
     font-family: var(--font-body);
-    font-weight: 700
 }
 
 .contact-method .contact-link {
@@ -953,7 +1159,7 @@ p.lead {
     padding: 18px;
     border-radius: 12px;
     background: #ffffff;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04)
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06)
 }
 
 #contactForm input,
@@ -1018,4 +1224,27 @@ footer {
     .map-grid {
         grid-template-columns: 1fr
     }
+}
+
+/* small styling for the table in modal */
+.pm-spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+.pm-spec-table th,
+.pm-spec-table td {
+    text-align: left;
+    padding: 6px 8px;
+    border-bottom: 1px solid #eee;
+    vertical-align: top;
+}
+
+.pm-unnamed-list {
+    margin: 6px 0 0 18px;
+}
+
+.pm-get-wrap {
+    margin-top: 12px;
 }
